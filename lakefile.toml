@@ -1,0 +1,15 @@
+name = "lean_project_4_10_0"
+version = "0.1.0"
+defaultTargets = ["lean_project_4_10_0"]
+
+[[lean_lib]]
+name = "LeanProject4100"
+
+[[lean_exe]]
+name = "lean_project_4_10_0"
+root = "Main"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.10.0"
